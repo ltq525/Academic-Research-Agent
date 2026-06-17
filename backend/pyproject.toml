@@ -1,9 +1,9 @@
 [project]
-name = "startagent-deep-researcher"
+name = "academic-research-agent"
 version = "0.0.1"
-description = "Fully local web research and summarization assistant powered by StartAgent."
+description = "Local academic research assistant for task planning, web search, evidence synthesis, and report generation."
 authors = [
-    { name = "Lance Martin" }
+    { name = "Academic Research Agent contributors" }
 ]
 readme = "README.md"          # 请确保存在该文件，或删除此行
 license = "MIT"               # 改为字符串

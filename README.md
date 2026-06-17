@@ -639,4 +639,4 @@ npm run build
 
 ## License
 
-`backend/pyproject.toml` 中声明项目 License 为 MIT。
+This project is licensed under the MIT License. See [LICENSE](./LICENSE) for details.

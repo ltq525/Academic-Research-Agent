@@ -1565,7 +1565,7 @@ wheels = [
 ]
 
 [[package]]
-name = "startagent-deep-researcher"
+name = "academic-research-agent"
 version = "0.0.1"
 source = { editable = "." }
 dependencies = [
