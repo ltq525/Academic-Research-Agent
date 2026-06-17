@@ -1,0 +1,67 @@
+[project]
+name = "startagent-deep-researcher"
+version = "0.0.1"
+description = "Fully local web research and summarization assistant powered by StartAgent."
+authors = [
+    { name = "Lance Martin" }
+]
+readme = "README.md"          # 请确保存在该文件，或删除此行
+license = "MIT"               # 改为字符串
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.115.0",
+    "tavily-python>=0.5.0",
+    "python-dotenv==1.0.1",
+    "requests>=2.31.0",
+    "openai>=1.12.0",
+    "uvicorn[standard]>=0.32.0",
+    "ddgs>=9.6.1",
+    "loguru>=0.7.3",
+    "langgraph>=1.2.4",
+]
+
+[project.optional-dependencies]
+dev = ["mypy>=1.11.1", "pytest>=9.0.0", "ruff>=0.6.1"]
+
+[build-system]
+requires = ["setuptools>=73.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]               # 自动发现 src 下的所有包
+
+[tool.setuptools.package-data]
+"*" = ["py.typed"]
+
+# 以下 ruff 配置不变...
+
+[tool.ruff]
+lint.select = [
+    "E",    # pycodestyle
+    "F",    # pyflakes
+    "I",    # isort
+    "D",    # pydocstyle
+    "D401", # First line should be in imperative mood
+    "T201",
+    "UP",
+]
+lint.ignore = [
+    "UP006",
+    "UP007",
+    "UP035",
+    "D417",
+    "E501",
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["D", "UP"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[dependency-groups]
+dev = [
+    "mypy>=1.11.1",
+    "pytest>=9.0.0",
+    "ruff>=0.12.7",
+]

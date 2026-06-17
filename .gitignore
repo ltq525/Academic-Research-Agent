@@ -1,0 +1,28 @@
+# Environment and local overrides
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Node / frontend
+node_modules/
+dist/
+coverage/
+
+# App runtime artifacts
+backend/notes/
+*.log
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
